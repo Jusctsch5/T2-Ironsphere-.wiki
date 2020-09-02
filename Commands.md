@@ -15,7 +15,7 @@ The following are skill-focused techniques, which require an amount of skill poi
 |-------------|---------------|---------------|-----|--------------------------------------------|
 | #say        |               | Speech         | 0   | Speak to all players within an area of your position (RP)|
 | #whisper    |               | Speech         | 0   | Speak to all players within an area of your position (smaller than #say, RP)|                                                                  
-| #tell       | [player]      | Speech         | 0   | Speak directly to another player                                                                 |
+| #tell       | [player-name]      | Speech         | 0   | Speak directly to another player                                                                 |
 | #respond    |               | Speech         | 0   | Respond to a player who has told you something via "#tell"                           |
 | #zone       |               | Speech        | 0   | Speak to all players within your zone           |
 | #party      |               | Speech        | 0   | Speak to all players in your party                                                                 |
