@@ -1,3 +1,5 @@
+| Skill            | Description
+|------------------|------------------------------------------------------------------------------------------|
 | Slashing         | Increases damage and chance to hit with slashing weapons                                 |
 | Piercing         | Increases damage and chance to hit with piercing weapons                                 |
 | Bludgeoning      | Increases damage and chance to hit with bludgening weapons                               |
