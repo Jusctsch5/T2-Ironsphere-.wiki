@@ -23,7 +23,7 @@ The following are skill-focused techniques, which require an amount of skill poi
 | #global     |               | Speech        | 0   | Speak to all members in the server                                                                 |
 | #group      |               | Speech        | 6   | Speak to all members of a group                                                                  |
 | #guild      |               | Speech        | 10  | Speak to all members within the guild you belong to              |
-| #compass    | [town or dungeon]| Sense Heading | 3   |  Used to find the cardinal location of the nearest town or dungeon                                                                 |
+| #compass    | [town/dungeon]| Sense Heading | 3   |  Used to find the cardinal location of the nearest town or dungeon                                                                 |
 | #track      | [player-name] | Sense Heading | 15  | Specifies the location of the provided player                                                                 | 
 | #advcompass | [zone]              | Sense Heading | 20  | Find location of specified zone                                                          |
 | #trackpack  | [player-name] | Sense Heading | 30  | Specifies the location of the provided player's pack                                                                 |
