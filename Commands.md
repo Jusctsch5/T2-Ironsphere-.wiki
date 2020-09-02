@@ -1,6 +1,9 @@
+The following are commands that can be performed in ironsphere. Some require a certain number of Skill Points within a Skill to be used.
 | Command     | Skill         | SP Required| Description                                                      |
 |-------------|---------------|-----|------------------------------------------------------------------|
-| #sleep      | ====          | 0   | Sleep in an adjacent bed, if able, to restore health and energy. |
+| #sleep      |               | 0   | Sleep in an adjacent bed, if able, to restore health and energy. |
+| #meditate   |               | 0   | Focus your mind to restore health and energy (less effective than sleeping). |
+| #wake       |               | 0   | Wake up from sleep or meditation.                                |
 | #say        | Speech        | 0   |                                                                  |
 | #whisper    | Speech        | 0   |                                                                  |
 | #tell       | Speech        | 0   |                                                                  |
