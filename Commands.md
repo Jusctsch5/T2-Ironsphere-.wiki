@@ -1,14 +1,18 @@
 The following are commands that can be performed in ironsphere. Some require a certain number of Skill Points within a Skill to be used.
+
+| Command     | Argument      | Description                                                      |
+|-------------|---------------|------------------------------------------------------------------|
+| #whatis     | [item-name]   | Displays information about a particular item |
+| #cast       | [spell-name]  | Attempts to cast the specified spell |
+| #sleep      |               | Sleep in an adjacent bed, if able, to restore health and energy. |
+| #meditate   |               | Focus your mind to restore health and energy (less effective than sleeping). |
+| #wake       |               | Wake up from sleep or meditation.                                |
+| #smith      |               | Use an anvil to create or improve weapons or armor |
+| #quickbind  | [number 1-0] [#command] | Set a bind to a number to use the specified #command |
+| #mount      |               | mount a creature |
+
 | Command     | Argument      | Skill         |SPReq| Description                                                      |
-|-------------|---------------|---------------|-----|------------------------------------------------------------------|
-| #whatis     | [item-name]   |               |     | Displays information about a particular item |
-| #cast       | [spell-name]  | Casting       |  X  | Attempts to cast the specified spell |
-| #sleep      |               |               |     | Sleep in an adjacent bed, if able, to restore health and energy. |
-| #meditate   |               |               |     | Focus your mind to restore health and energy (less effective than sleeping). |
-| #wake       |               |               |     | Wake up from sleep or meditation.                                |
-| #smith      |               |               |     | Use an anvil to create or improve weapons or armor |
-| #quickbind  | [number 1-0] [#command]  |    |     | Set a bind to a number to use the specified #command |
-| #mount      |               |               |     | mount a creature |
+|-------------|---------------|---------------|-----|--------------------------------------------|
 | #say        |               | Speech         | 0   | Speak to all players within an area of your position (RP)|
 | #whisper    |               | Speech         | 0   | Speak to all players within an area of your position (smaller than #say, RP)|                                                                  
 | #tell       | [player]      | Speech         | 0   | Speak directly to another player                                                                 |
