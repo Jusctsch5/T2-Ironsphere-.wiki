@@ -5,7 +5,7 @@ _"I'm looking at the source code, and I definitely don't understand how this gam
 ### History
 Tribes 2 was one of the first games that I was aware of that supported LAN play, had an easy method of performing modifications, and had an active community. This mod probably wasn't one of the more popular ones. I enjoyed randomly walking around, exploring new areas, and dying in the 1.0 version of the game. The mod that I managed to pull together is based on the 2.0 version, which I believe is more playable due to the addition of certain features that I'll go over below (QUICKBINDS).Those that enjoy a minimalist experience (i.e. more like ADOM versus Skyrim) will likely enjoy some parts of this game.
 
-2020 Update - This is a fork of a more recent version, which has many new additions. I've ported over my changes and will continue to plug away at a few more QoL changes.
+2020 Update - This is a fork of a more recent version, which has many new additions. I've ported over my changes and will continue to plug away at a few more QoL changes. (Thanks Phantom139! and others credited on his page)
 
 ### General Tips
 (In this section, I will regurgitate helpful tips that I've discovered in playing the game.)  
