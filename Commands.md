@@ -1,4 +1,4 @@
-| Command     | Skill         | SP  | Description                                                      |
+| Command     | Skill         | SP Required| Description                                                      |
 |-------------|---------------|-----|------------------------------------------------------------------|
 | #sleep      | ====          | 0   | Sleep in an adjacent bed, if able, to restore health and energy. |
 | #say        | Speech        | 0   |                                                                  |
