@@ -13,7 +13,7 @@ Tribes 2 was one of the first games that I was aware of that supported LAN play,
  * Similarly, Ranged and Magic attacks should not be depended on at lower levels.
  * Your bank starts out with 2500 gold.
  * You no longer drop items where you die. (2020 edition)
- * You can sleep on beds to recover your health and mana with #sleep.
+ * You can sleep on beds to recover your health and mana with #sleep, wake up with #wake.
  * Speaking of beds, they act as respawn points, so search them out!
  * Most weapons and armor have skill requirements. Improve your skills to equip them
  * The cave across the bridge is the first dungeon. 
@@ -23,16 +23,16 @@ Tribes 2 was one of the first games that I was aware of that supported LAN play,
 
 ### Controls
 (Note - this whole section assumes that you're running with the base set of controls. If you want to modify the controls, you are able to by hitting Escape, clicking OPTIONS, and navigating to CONTROLS. Actually, that's a better reference than this document will ever be. Anyway...)  
-Movement is handled with the wasd keys.   
-'C' opens up the Ironsphere Menu GUI made exclusively for the mod. It allows the viewing of stats, allocation of skills, modification of what LCK does, and miscellaneous party options.  
-'I' or 'enter' opens up the Inventory, where items can be equipped and used.  
-'The Mouse Wheel' can be used to quickly switch weapons.  
-'#' or 'u' opens up the in-game command window, which is used for spells, skills, and NPC dialog.  
-'Control+K' commits suicide. (If you heard someone reference control-K, this is where it's from).  
+* Movement is handled with the wasd keys.   
+* 'C' opens up the Ironsphere Menu GUI made exclusively for the mod. It allows the viewing of stats, allocation of skills, modification of what LCK does, * and miscellaneous party options.  
+* 'I' or 'enter' opens up the Inventory, where items can be equipped and used.  
+* 'The Mouse Wheel' can be used to quickly switch weapons.  
+* '#' or 'u' opens up the in-game command window, which is used for spells, skills, and NPC dialog.  
+* 'Control+K' commits suicide. (If you heard someone reference control-K, this is where it's from).  
 
 ### Quickbinding
 Quickbinding allows the mapping of text output to numerical buttons. As Ironsphere uses text output to control casting spells, activating skills, and communicating with NPCs, this is extremely valuable and should be understood if one wants to actually play the game.
-Quickbinding is one of the new features with the 2.0 version of the game. As mentioned above, I assume that you are playing with the default configurations which uses 0-9 as the quickbind keys. There are 0-5 quickbind keys by default, that means you get 6 quickbinds. More can be added, if needed, by modifying optional configurations. 
+Quickbinding is one of the new features with the 2.0 version of the game. 1-9, and 0 are valid keys to quickbind
 
 To make a quickbind, follow the recipe below:  
 "#quickbind $quickbindKey $text"  
