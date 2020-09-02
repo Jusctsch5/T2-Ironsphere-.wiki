@@ -1,5 +1,4 @@
-The following are commands that can be performed in ironsphere. Some require a certain number of Skill Points within a Skill to be used.
-
+The following are commands that can be performed in ironsphere. 
 | Command     | Argument      | Description                                                      |
 |-------------|---------------|------------------------------------------------------------------|
 | #whatis     | [item-name]   | Displays information about a particular item |
@@ -11,6 +10,7 @@ The following are commands that can be performed in ironsphere. Some require a c
 | #quickbind  | [number 1-0] [#command] | Set a bind to a number to use the specified #command |
 | #mount      |               | mount a creature |
 
+The following are skill-focused techniques, which require an amount of skill points to activate
 | Command     | Argument      | Skill         |SPReq| Description                                                      |
 |-------------|---------------|---------------|-----|--------------------------------------------|
 | #say        |               | Speech         | 0   | Speak to all players within an area of your position (RP)|
