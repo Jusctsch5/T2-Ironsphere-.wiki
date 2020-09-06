@@ -3,7 +3,7 @@ The purpose of this page is to provide step-by-step instructions for installing 
 ### Setup
 * Download Tribes 2 from http://www.tribesnext.com/ 
 * Install Tribes 2
-* Optional - Download the Tribes Next Patch and execute it. (Required for online play)
+* Optional - Download the Tribes Next Patch and execute it. (Required for online play, not required for offline play)
 * Choice - Do This:
 * Navigate to the Tribes2\GameData directory.
 * Clone the git repo from https://github.com/Jusctsch5/IS/commits/master.
