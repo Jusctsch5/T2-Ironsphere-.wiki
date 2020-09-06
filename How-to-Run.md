@@ -1,5 +1,6 @@
-### The purpose of this document is to provide step-by-step instructions for installing Tribes 2 and the Ironsphere RPG mod.
+The purpose of this page is to provide step-by-step instructions for installing Tribes 2 and the Ironsphere RPG mod.
 
+### Setup
 * Download Tribes 2 from http://www.tribesnext.com/ 
 * Install Tribes 2
 * Optional - Download the Tribes Next Patch and execute it. (Required for online play)
