@@ -11,27 +11,31 @@
 * Extract the files seen to the related directory
 
 ### Creating and Joining a Server (LAN, Offline)
-* Run the Ironsphere batch file (one of the extracted files).
-* Log in with your account or make one if you have not already.
-* Click on the LAN Game tab at the bottom of the screen.
-* A new warrior can be created from the left side of the screen. Only the name of the warrior matters for Ironsphere.
-* When the proper warrior has been selected, click on the JOIN tab in the upper left-hand corner. 
-* Refresh the list (bottom button) and join the active server titled Ironsphere RPG (or a more obvious name if I decide to rename the default).
-* Click JOIN (bottom button).
+* Start the server via - run "Ironsphere Offline Server Start.bat"
+* Run "Ironsphere Offline Play.bat"
+* Go to Join Game, the previosuly created 
+* Uncheck 'Dedicated Server' in Advanced Options
+* Launch the game
 
 ### Creating and Joining a Server (Online)
+* Start the server via - run "Ironsphere Online Server Start.bat"
+* Verify that TribesNext can communicate with your server
+* This will require opening up port 28000 on both your PC and router (via port forwarding)
+* Run "Ironsphere Online Play.bat"
+* Log in as your Tribes Next user
+* Find the server (again, should be labeled appropriately), and join it
+
+### Playing Offline without setting up a dedicated server
+* Run "Ironsphere Offline Play.bat"
+* Go to Host Game, Host a game. It should say IS
+* Uncheck 'Dedicated Server' in Advanced Options
+* Launch the game
 
 ### Gotchas:
 * Make sure to run the mentioned batch files or else you may be greeted with this message:
 "This is a TribesNext server. You must install the TribesNExt client to play. ..."
 * This message also seems to imply that the TribesNext patch failed to apply across all files. I haven't had this issue, but now you're warned.
-	
-
-### Playing Online (Not sure if this is a requirement when going through Hamachi):
-* Configure Ports such that T2RPG can communicate to the hosted server.
-* Perhaps also open the related port on your router.
-* http://www.tribesnext.com/forum/index.php?topic=2746.0
-
+* New character can be created by creating a new profile
 
 
 
