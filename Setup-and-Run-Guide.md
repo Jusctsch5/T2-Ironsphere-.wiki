@@ -2,14 +2,13 @@ The purpose of this page is to provide step-by-step instructions for installing 
 
 ### Setup
 * Download Tribes 2 from http://www.tribesnext.com/ 
-* Install Tribes 2
-* Optional - Download the Tribes Next Patch and execute it. (Required for online play, not required for offline play)
+* Install Tribes 2 (Following the instructions provided at the above link, e.g. install the patch)
 * Choice - Do This:
 * Navigate to the Tribes2\GameData directory.
 * Clone the git repo from https://github.com/Jusctsch5/IS/commits/master.
 * Or This:
 * Download the zip file https://github.com/Jusctsch5/IS/archive/master.zip
-* Extract the files seen to the related directory
+* Extract the files seen to the related IS/Ironsphere directory
 
 ### Creating and Joining a Server (LAN, Offline)
 * Start the server via - run "Ironsphere Offline Server Start.bat"
